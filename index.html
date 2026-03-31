@@ -529,7 +529,9 @@
       goldInputEl.addEventListener("focus", function () {
         goldInputEl.select();
       });
-      goldInputEl.addEventListener("click", function () {
+      goldInputEl.addEventListener("mousedown", function (e) {
+        e.preventDefault();
+        goldInputEl.focus();
         goldInputEl.select();
       });
       goldInputEl.addEventListener("keydown", function (e) {
