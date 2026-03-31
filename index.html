@@ -526,6 +526,12 @@
       }
 
       calcBtn.addEventListener("click", runCalc);
+      goldInputEl.addEventListener("focus", function () {
+        goldInputEl.select();
+      });
+      goldInputEl.addEventListener("click", function () {
+        goldInputEl.select();
+      });
       goldInputEl.addEventListener("keydown", function (e) {
         if (e.key === "Enter") {
           runCalc();
